@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Fabric & Rope Lab",
+    "id": "fabric-rope-demo",
+    "description": "Simulate voxel fabric, rope tension, wind, and failure",
+    "start": "fabric-rope-demo.start",
+    "dependencies": ["fabric_rope_demo_game"],
+    "assets": []
+  },
+  {
+    "name": "Skyway Runner",
+    "id": "runner",
+    "description": "Third-person lane running and jumping",
+    "start": "runner.start",
+    "dependencies": ["runner_game"],
+    "assets": [
+      "assets/textures/sky/aether-sky.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/base_color.png",
+      "assets/voxel_materials/terrain/textures/base_color.png",
+      "assets/voxel_materials/terrain/textures/normal.png",
+      "assets/voxel_materials/terrain/textures/orm.png"
+    ]
+  },
+  {
+    "name": "Aether Shipwright",
+    "id": "shipwright",
+    "description": "Build a skyship voxel by voxel",
+    "start": "shipwright.start",
+    "dependencies": ["shipwright_game"],
+    "assets": [
+      "assets/voxel_materials/wooden_plank/textures/walnut/base_color.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/height.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/normal.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/ao.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/orm.png",
+      "assets/voxel_materials/wooden_plank/textures/end_grain.png",
+      "assets/voxel_materials/wooden_plank/textures/debug_atlas.png",
+      "assets/voxel_materials/terrain/textures/base_color.png",
+      "assets/voxel_materials/terrain/textures/normal.png",
+      "assets/voxel_materials/terrain/textures/orm.png",
+      "assets/voxel_materials/iron/textures/base_color.png",
+      "assets/voxel_materials/iron/textures/normal.png",
+      "assets/voxel_materials/iron/textures/height.png",
+      "assets/voxel_materials/iron/textures/orm.png",
+      "assets/textures/sky/aether-sky.png",
+      "assets/textures/shipwright/glass.png"
+    ]
+  },
+  {
+    "name": "Sandbox",
+    "id": "sandbox",
+    "description": "Build, fly and grapple across a floating voxel meadow",
+    "start": "sandbox.start",
+    "dependencies": ["sandbox_game"],
+    "assets": [
+      "assets/textures/shipwright/glass.png",
+      "assets/textures/sky/aether-sky.png",
+      "assets/voxel_materials/wooden_plank/textures/walnut/base_color.png",
+      "assets/voxel_materials/terrain/textures/base_color.png",
+      "assets/voxel_materials/terrain/textures/normal.png",
+      "assets/voxel_materials/terrain/textures/orm.png",
+      "assets/voxel_materials/wooden_plank/textures/end_grain.png",
+      "assets/voxel_materials/iron/textures/base_color.png"
+    ]
+  }
+]

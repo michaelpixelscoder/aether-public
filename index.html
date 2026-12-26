@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <base href="/aether-public/">
+  <title>Aether Isles — Lobby</title>
+  <link rel="stylesheet" href="/aether-public/style.css">
+</head>
+<body class="lobby">
+  <main>
+    <p class="eyebrow">AETHER ISLES</p>
+    <h1>Prototype Lobby</h1>
+    <p class="intro">Choose a game or systems experiment.</p>
+    <section id="games" class="games"><p>Loading games...</p></section>
+  </main>
+  <canvas id="aether-canvas" aria-label="Aether game canvas"></canvas>
+  <header id="game-header" class="game-header">
+    <a id="lobby-button" class="lobby-button" href="/aether-public/">Lobby</a>
+    <div class="game-header-info">
+      <strong id="game-title">Loading game</strong>
+      <span id="game-help"></span>
+    </div>
+  </header>
+  <div id="touch-controls" class="touch-controls" aria-label="Touch controls" hidden>
+    <div class="touch-pad">
+      <button type="button" data-key="KeyW" aria-label="Move forward">▲</button>
+      <div>
+        <button type="button" data-key="KeyA" aria-label="Move left">◀</button>
+        <button type="button" data-key="KeyS" aria-label="Move backward">▼</button>
+        <button type="button" data-key="KeyD" aria-label="Move right">▶</button>
+      </div>
+    </div>
+    <div class="touch-actions"></div>
+  </div>
+  <aside class="engine-status"><span id="engine-status">Preparing shared engine</span><div class="engine-track"><div id="engine-progress"></div></div></aside>
+  <div id="game-loading" class="game-loading">
+    <div class="game-loading-card"><p id="game-loading-title">Loading game</p><div class="engine-track"><div id="game-loading-progress"></div></div><span id="game-loading-label">Preparing game assets</span></div>
+  </div>
+  <script type="module" src="/aether-public/lobby-loader.js"></script>
+</body>
+</html>
+
